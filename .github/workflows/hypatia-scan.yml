@@ -33,6 +33,6 @@ jobs:
     # failure: the reusable still clones hypatia@HEAD and runs mix escript.build.
     # That class of red is estate-wide (hypatia#863 broke HEAD on 2026-09-26)
     # and is not a consumer finding. See docs/status/HYPATIA-GATE.adoc.
-    uses: metadatastician/standards/.github/workflows/hypatia-scan-reusable.yml@8d1a2aab4211493cf42f147f2080f024605797dc
+    uses: metadatastician/standards/.github/workflows/hypatia-scan-reusable.yml@fe1656a2e400e3da04e8308e9d8430f3b9b27609
     secrets:
       HYPATIA_SCAN_PAT: ${{ secrets.HYPATIA_SCAN_PAT }}
