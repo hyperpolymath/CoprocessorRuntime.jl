@@ -18,6 +18,6 @@ permissions:
 
 jobs:
   governance:
-    uses: metadatastician/standards/.github/workflows/governance-reusable.yml@8d1a2aab4211493cf42f147f2080f024605797dc
+    uses: metadatastician/standards/.github/workflows/governance-reusable.yml@fe1656a2e400e3da04e8308e9d8430f3b9b27609
     with:
       hypatia-ref: 51ab6496bf47e30a0576d503df31fec30f3cfe56
